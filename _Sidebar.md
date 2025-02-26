@@ -4,12 +4,12 @@
 ### [Socket Acquisition](https://github.com/fonnymunkey/Socketed/wiki/Socket-acquisition)
 
 ## [Gem Types](https://github.com/fonnymunkey/Socketed/wiki/Gem-Types)
-### Filters
-### Slots
+### [Filters](https://github.com/fonnymunkey/Socketed/wiki/Filters)
+### [Slots](https://github.com/fonnymunkey/Socketed/wiki/Slots)
 
-## Gem Combinations
+## [Gem Combinations](https://github.com/fonnymunkey/Socketed/wiki/Gem-Combinations)
 
 ## [Effect Types](https://github.com/fonnymunkey/Socketed/wiki/Effect-Types)
-### Targets
-### Activators
-### Conditions
+### [Targets](https://github.com/fonnymunkey/Socketed/wiki/Targets)
+### [Activators](https://github.com/fonnymunkey/Socketed/wiki/Activators)
+### [Conditions](https://github.com/fonnymunkey/Socketed/wiki/Conditions)
