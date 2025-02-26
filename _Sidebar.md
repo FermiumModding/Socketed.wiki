@@ -9,7 +9,7 @@
 - [Gem Combinations](https://github.com/fonnymunkey/Socketed/wiki/Gem-Combinations)
 
 ## Effects
-- [Effect Types](https://github.com/fonnymunkey/Socketed/wiki/Effect-Types)
+- [Effects](https://github.com/fonnymunkey/Socketed/wiki/Effects)
 - [Targets](https://github.com/fonnymunkey/Socketed/wiki/Targets)
 - [Activators](https://github.com/fonnymunkey/Socketed/wiki/Activators)
 - [Conditions](https://github.com/fonnymunkey/Socketed/wiki/Conditions)
