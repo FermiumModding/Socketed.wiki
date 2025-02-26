@@ -1,1 +1,3 @@
-todo
+- Potion Name, required, modid:potionname
+- Minimum Amplifier, default undefined (=any)
+- Minimum Duration, default undefined (=any)
