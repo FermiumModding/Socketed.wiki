@@ -8,7 +8,7 @@ Example:
 
 ```
 "Effect Type": "Potion",
-"Potion Name": "minecraft:slowness",
+"Potion Name": "minecraft:strength",
 "Amplifier": 0,
 "Duration": 200,
 "Activator": {
