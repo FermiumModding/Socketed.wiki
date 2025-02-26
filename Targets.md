@@ -22,11 +22,11 @@ Example:
 
 "Targets": [
 
+        "Targets": [
         {
           "Target Type": "Self AOE",
           "Condition": { "Is Burning"}
         },
-
         { 
           "Target Type": "Self",
           "Condition": {
