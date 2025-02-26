@@ -1,1 +1,1 @@
-todo
+- Biome Type, required, BiomeDictionary Type like HOT, COLD, SPARSE, DRY, MAGICAL
