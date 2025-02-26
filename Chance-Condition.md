@@ -1,1 +1,1 @@
-todo
+- Chance, required, any float between 0 and 1
