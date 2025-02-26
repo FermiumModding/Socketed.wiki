@@ -11,10 +11,7 @@ Example:
 "Potion Name": "minecraft:strength",
 "Amplifier": 0,
 "Duration": 200,
-"Activator": {
-	"Activation Rate": 199,
-	"Activator Type": "Passive"
-},
-"Targets": [{"Target Type": "Self"}],
+"Activator": { "Activator Type": "Passive", "Activation Rate": 199 },
+"Targets": [{ "Target Type": "Self" }],
 "Equipment Slot Type": "BODY"
 ```
