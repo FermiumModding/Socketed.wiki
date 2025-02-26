@@ -1,1 +1,3 @@
-todo
+- Allows Melee, default true
+- Allows Ranged, default true
+- Allows Other, default true
