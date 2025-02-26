@@ -13,10 +13,10 @@
 - Cancel Event
 - Multi Effect
 
-RLSocketed adds
+[RLSocketed](https://github.com/Nischhelm/RLSocketed/) adds
 - Dodge Force (Activatable)
 
-DistinctSocketedDescriptions adds the following Activatable effects
+[DistinctSocketedDescriptions](https://github.com/Nischhelm/DistinctSocketDescriptions) adds the following Activatable effects
 - DDD Damage
 - DDD Resistance
 - DDD Remove Immunity
