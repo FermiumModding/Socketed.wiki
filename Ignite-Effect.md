@@ -1,1 +1,1 @@
-todo
+- Duration, required, any positive integer
