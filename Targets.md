@@ -21,13 +21,16 @@ Every target can have a [condition](https://github.com/fonnymunkey/Socketed/wiki
 Example:
 
 "Targets": [
+
         {
           "Target Type": "Self AOE",
           "Condition": { "Is Burning"}
         },
+
         { 
           "Target Type": "Self",
           "Condition": {
 "Condition Type":"Chance",
-"Chance":0.01
+"Chance":0.01 } }
+
 ]
