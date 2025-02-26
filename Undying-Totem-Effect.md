@@ -1,1 +1,1 @@
-todo
+- Requires Death Totem Check Activator
