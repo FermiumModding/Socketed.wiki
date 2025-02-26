@@ -1,1 +1,1 @@
-todo
+- Tick Amount, required, sets to maxHurtResistantTime + ticks
