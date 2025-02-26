@@ -15,11 +15,11 @@ Example:
   "Text Color": "WHITE",
   "Effects": [
     {
+      "Effect Type": "Attribute",
+      "Equipment Slot Type": "ALL",
       "Attribute Name": "generic.luck",
       "Modifier Amount": "[1 : 2] int",
-      "Modifier Operation": 0,
-      "Effect Type": "Attribute",
-      "Equipment Slot Type": "ALL"
+      "Modifier Operation": 0
     }
   ],
   "Filters": [
