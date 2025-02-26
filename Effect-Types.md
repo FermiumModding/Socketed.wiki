@@ -1,3 +1,5 @@
+All effects need to define an ["Equipment Slot Type"](https://github.com/fonnymunkey/Socketed/wiki/Slots) for which the effect will be valid
+
 ## Effect Types
 
 ### Static
