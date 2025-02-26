@@ -1,15 +1,15 @@
 ### [Getting Started](https://github.com/fonnymunkey/Socketed/wiki/Getting-started)
 
-### Sockets
-#### Socket Acquisition
+### [Sockets](https://github.com/fonnymunkey/Socketed/wiki/Sockets)
+#### [Socket Acquisition](https://github.com/fonnymunkey/Socketed/wiki/Socket-acquisition)
 
-### Gem Types
+### [Gem Types](https://github.com/fonnymunkey/Socketed/wiki/Gem-Types)
 #### Filters
 #### Slots
 
 ### Gem Combinations
 
-### Effects
+### [Effect Types](https://github.com/fonnymunkey/Socketed/wiki/Effect-Types)
 #### Targets
 #### Activators
 #### Conditions
