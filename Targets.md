@@ -6,7 +6,7 @@ Default Socketed target types are
 - Self AOE
 - Other AOE
 
-Example: A potion gem effect will 
+A potion gem effect will 
 - Self: apply the potion effect on the player that wears the gems in their sockets
 - Other: apply the potion effect on the "other" entity defined by the activator (for example the hit entity in Attacking activator)
 - Self AOE: apply the potion effect on entities around the player, excluding the player itself
@@ -28,7 +28,7 @@ Example where an effect will trigger on bystanding enemies if they are burning, 
         },
         { 
           "Target Type": "Self",
-          "Condition": { "Condition Type":"Chance", "Chance":0.01 }
+          "Condition": { "Condition Type": "Chance", "Chance":0.01 }
         }
 
 ]
