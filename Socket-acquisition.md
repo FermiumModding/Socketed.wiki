@@ -9,20 +9,25 @@ There are three default ways how items can roll sockets on item generation: Vill
 
 Here you define a list of socket tiers that should be added to the item.
 
-Example: "set_sockets": {
+Example: 
+
+"function":"set_sockets",
+
 "socketTiers": [3,3,3,3]
-}
 
 ### "socket_randomly"
 
 Here you define a rollChance, a rollCount and a max amount of rollable sockets maxSockets. The item will roll sockets as often as you define in rollCount with the given rollChance. If it succeeds the roll, a random socket will be added to the item using the fixed weighted chance for the tiers defined in the socketed.cfg file. It will never roll more sockets than you define in maxSockets.
 
 Example: 
-"socket_randomly": {
+
+"function":"socket_randomly"
+
 "rollChance": 0.5,
+
 "rollCount": 3,
+
 "maxSockets": 2
-}
 
 ## 3. Via socket items
 
