@@ -3,7 +3,7 @@ Gems have the following properties:
 - _Display Name_, required, lang key recommended
 - _Gem Tier_, default 0
 - _Text Color_, [minecraft textformatting names](https://minecraft.fandom.com/wiki/Formatting_codes), default GRAY
-- _Effects_, List of [Gem Effects](https://github.com/fonnymunkey/Socketed/wiki/Effect-Types)
+- _Effects_, List of [Gem Effects](https://github.com/fonnymunkey/Socketed/wiki/Effects)
 - _Filters_, List of [Filters](https://github.com/fonnymunkey/Socketed/wiki/Filters) to define what item(s) will be this type of gem
 
 
