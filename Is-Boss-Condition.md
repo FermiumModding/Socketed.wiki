@@ -1,1 +1,1 @@
-todo
+### Condition Type: _Is Boss_
