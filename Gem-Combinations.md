@@ -54,7 +54,7 @@ Example:
 
 ```
 {
-  "Display Name": "socketed.tooltip.default.wiki_combination",
+  "Display Name": "socketed.tooltip.wiki.testcombination",
   "Text Color": "BLACK",
   "Strict Order": true,
   "Strict Count": true,
