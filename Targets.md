@@ -20,8 +20,8 @@ Every target can have a [condition](https://github.com/fonnymunkey/Socketed/wiki
 
 Example where an effect will trigger on bystanding enemies if they are burning, and can apply on the player with a rare chance of 1%:
 
+```
 "Targets": [
-
         {
           "Target Type": "Self AOE",
           "Condition": { "Condition Type": "Is Burning" }
@@ -30,5 +30,5 @@ Example where an effect will trigger on bystanding enemies if they are burning, 
           "Target Type": "Self",
           "Condition": { "Condition Type": "Chance", "Chance":0.01 }
         }
-
 ]
+```
