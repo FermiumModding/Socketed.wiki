@@ -1,15 +1,15 @@
-## Getting started
+### Getting started
 
-## Sockets
-### Socket Acquisition
+### Sockets
+#### Socket Acquisition
 
-## Gem Types
-### Filters
-### Slots
+### Gem Types
+#### Filters
+#### Slots
 
-## Gem Combinations
+### Gem Combinations
 
-## Effects
-### Targets
-### Activators
-### Conditions
+### Effects
+#### Targets
+#### Activators
+#### Conditions
