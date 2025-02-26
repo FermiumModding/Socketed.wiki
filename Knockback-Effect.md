@@ -1,3 +1,5 @@
+### Effect Type: _Knockback_
+
 - Strength, required, any positive float
 - Inverted, default false
 
