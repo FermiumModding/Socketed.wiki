@@ -1,5 +1,3 @@
-## [Getting Started](https://github.com/fonnymunkey/Socketed/wiki/Getting-started)
-
 ## [Sockets](https://github.com/fonnymunkey/Socketed/wiki/Sockets)
 - [Socket Acquisition](https://github.com/fonnymunkey/Socketed/wiki/Socket-acquisition)
 
