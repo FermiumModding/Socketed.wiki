@@ -1,1 +1,3 @@
-todo
+- Attribute Name, required, generic.attackDamage
+- Modifier Amount, required, RandomValueRange
+- Modifier Operation, required, 0=ADD, 1=MULT_BASE, 2=MULT_TOTAL
