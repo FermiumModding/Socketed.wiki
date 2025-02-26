@@ -1,1 +1,1 @@
-TODO
+- Activation Rate, any positive integer
