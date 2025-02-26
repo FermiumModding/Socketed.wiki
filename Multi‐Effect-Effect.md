@@ -1,1 +1,2 @@
-todo
+- Sub-Effects, required, list of at least 2 sub effects
+- Requires sub effects to use "Multi Effect" Activator
