@@ -4,8 +4,7 @@
 ## [Gem Types](https://github.com/fonnymunkey/Socketed/wiki/Gem-Types)
 - [Filters](https://github.com/fonnymunkey/Socketed/wiki/Filters)
 - [Slots](https://github.com/fonnymunkey/Socketed/wiki/Slots)
-
-## [Gem Combinations](https://github.com/fonnymunkey/Socketed/wiki/Gem-Combinations)
+- [Gem Combinations](https://github.com/fonnymunkey/Socketed/wiki/Gem-Combinations)
 
 ## [Effect Types](https://github.com/fonnymunkey/Socketed/wiki/Effect-Types)
 - [Targets](https://github.com/fonnymunkey/Socketed/wiki/Targets)
