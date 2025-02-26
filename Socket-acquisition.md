@@ -7,7 +7,9 @@ There are three default ways how items can roll sockets on item generation: Vill
 ## 2. Via Loot Functions
 ### set_sockets
 
-Here you define a list of socket tiers that should be added to the item using the entry "socketTiers": [3,3,3,3]
+Here you define a list of socket tiers that should be added to the item.
+
+Example: "set_sockets":{"socketTiers": [3,3,3,3]}
 
 ### socket_randomly
 
