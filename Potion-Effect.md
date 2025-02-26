@@ -1,1 +1,3 @@
-todo
+- Potion Name, required, modid:potionname
+- Amplifier, required, any integer
+- Duration, required, any integer
