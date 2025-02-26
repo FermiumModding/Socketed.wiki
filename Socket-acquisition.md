@@ -1,4 +1,4 @@
-Socketed by default allows two ways of items acquiring sockets
+Socketed by default allows three ways of items acquiring sockets
 
 ## 1. On item generation
 
@@ -23,3 +23,7 @@ Example:
 "rollCount": 3,
 "maxSockets": 2
 }
+
+## 3. Via socket items
+
+Socketed adds items for each socket type which can be added to items by combining the socketing tool, the socket item and the item to be socketed in a crafting grid. Socketed doesn't provide a default way to acquire those socket items.
