@@ -1,4 +1,4 @@
-All effects need to define an [_Equipment Slot Type_](https://github.com/fonnymunkey/Socketed/wiki/Slots) for which the effect will be valid
+Gems and Gem Combinations have a list of effects defined by their _Effect Type_ property. All effects need to define an [_Equipment Slot Type_](https://github.com/fonnymunkey/Socketed/wiki/Slots) for which the effect will be valid.
 
 ## Effect Types
 
