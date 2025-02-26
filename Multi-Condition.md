@@ -10,6 +10,7 @@ Example:
 ```
 "Condition": {
 	"Condition Type": "Multi",
+	"Logic Type": "AND"
 	"Sub-Conditions": [
 		{"Condition Type": "Chance", "Chance": 0.5},
 		{"Condition Type": "Is Burning"}
