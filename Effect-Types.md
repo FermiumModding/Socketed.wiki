@@ -1,23 +1,23 @@
 ## Effect Types
 
 ### Static
-- Attribute
+- [Attribute](https://github.com/fonnymunkey/Socketed/wiki/Attribute-Effect)
 
-### Activatable
-- Potion
-- Bypass Iframes
-- Extra Iframes
-- Ignite
-- Knockback
-- Undying Totem
-- Cancel Event
-- Multi Effect
+### [Activatable](https://github.com/fonnymunkey/Socketed/wiki/Activatable-Effect)
+- [Bypass Iframes](https://github.com/fonnymunkey/Socketed/wiki/Bypass-Iframes-Effect)
+- [Cancel Event](https://github.com/fonnymunkey/Socketed/wiki/Cancel-Event-Effect)
+- [Extra Iframes](https://github.com/fonnymunkey/Socketed/wiki/Extra-Iframes-Effect)
+- [Ignite](https://github.com/fonnymunkey/Socketed/wiki/Ignite-Effect)
+- [Knockback](https://github.com/fonnymunkey/Socketed/wiki/Knockback-Effect)
+- [Multi Effect](https://github.com/fonnymunkey/Socketed/wiki/Multi%E2%80%90Effect-Effect)
+- [Potion](https://github.com/fonnymunkey/Socketed/wiki/Potion-Effect)
+- [Undying Totem](https://github.com/fonnymunkey/Socketed/wiki/Undying-Totem-Effect)
 
 [RLSocketed](https://github.com/Nischhelm/RLSocketed/) adds
 - Dodge Force (Activatable)
 
 [DistinctSocketedDescriptions](https://github.com/Nischhelm/DistinctSocketDescriptions) adds the following Activatable effects
-- DDD Damage
-- DDD Resistance
-- DDD Remove Immunity
 - DDD Apply Immunity
+- DDD Damage
+- DDD Remove Immunity
+- DDD Resistance
