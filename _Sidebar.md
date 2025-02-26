@@ -1,5 +1,5 @@
 ## Sockets
-- [Sockets](https://github.com/fonnymunkey/Socketed/wiki/Sockets)
+- [Socket Types](https://github.com/fonnymunkey/Socketed/wiki/Sockets)
 - [Socket Acquisition](https://github.com/fonnymunkey/Socketed/wiki/Socket-acquisition)
 
 ## Gems
