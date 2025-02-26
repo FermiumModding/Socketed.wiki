@@ -1,3 +1,5 @@
+All activatable effects require an activator to activate the effect in specified scenarios. Activators can define a [_Condition_](https://github.com/fonnymunkey/Socketed/wiki/Conditions) they will check when they try to activate the effect.
+
 ## Activator Types
 
 - [Passive](https://github.com/fonnymunkey/Socketed/wiki/Passive-Activator)
@@ -12,3 +14,13 @@
 [DistinctSocketedDescriptions](https://github.com/Nischhelm/DistinctSocketDescriptions) adds
 - DDD Attacking
 - DDD Attacked
+
+Example:
+
+```
+"Activator": {
+	"Activation Rate": 9,
+	"Activator Type": "Passive"
+	"Condition": {"Condition Type": "Is Burning"}
+}
+````
