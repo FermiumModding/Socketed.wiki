@@ -18,7 +18,7 @@ Example:
       "Effect Type": "Attribute",
       "Equipment Slot Type": "ALL",
       "Attribute Name": "generic.luck",
-      "Modifier Amount": "[1 : 2] int",
+      "Modifier Amount": 2,
       "Modifier Operation": 0
     }
   ],
