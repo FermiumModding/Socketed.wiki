@@ -17,3 +17,17 @@ AOE targets require a specified "Block Range" integer, which will be used to fin
 ## Conditions
 
 Every target can have a [condition](https://github.com/fonnymunkey/Socketed/wiki/Conditions). Different than the condition of the [Activator](https://github.com/fonnymunkey/Socketed/wiki/Activators), this condition will be checked for each entity that will be a target of this effect. So for example in Self AOE the activator condition checks on activation, while the target condition will check for each AOE target around the player. This allows for example to set a chance for the effect to trigger individually by affected entity instead of globally for all targets.
+
+Example:
+
+"Targets": [
+        {
+          "Target Type": "Self AOE",
+          "Condition": { "Is Burning"}
+        },
+        { 
+          "Target Type": "Self",
+          "Condition": {
+"Condition Type":"Chance",
+"Chance":0.01
+]
