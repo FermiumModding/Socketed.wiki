@@ -1,4 +1,4 @@
-All activatable effects require an activator to activate the effect in specified scenarios. Activators can define a [_Condition_](https://github.com/fonnymunkey/Socketed/wiki/Conditions) they will check when they try to activate the effect.
+All [activatable effects](https://github.com/fonnymunkey/Socketed/wiki/Activatable-Effect) require an activator to activate the effect in specified scenarios. Activators can define a [_Condition_](https://github.com/fonnymunkey/Socketed/wiki/Conditions) they will check when they try to activate the effect.
 
 ## Activator Types
 
