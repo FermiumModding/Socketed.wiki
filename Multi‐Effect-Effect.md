@@ -1,4 +1,4 @@
-- Sub-Effects, required, list of at least 2 sub effects
+- _Sub-Effects_, required, list of at least 2 sub effects
 
 Using this activatable effect allows to apply multiple activatable effects on activation. Requires all sub effects to use the _[Multi Effect](https://github.com/fonnymunkey/Socketed/wiki/Multi-Effect-Activator)_ activator and slot type ALL.
 
