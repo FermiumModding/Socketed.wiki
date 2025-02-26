@@ -9,7 +9,16 @@ There are three default ways how items can roll sockets on item generation: Vill
 
 Here you define a list of socket tiers that should be added to the item.
 
-Example: "function":"set_sockets", "socketTiers": [3,3,3,3]
+Example: 
+
+```
+"functions": [
+	{
+		"function":"set_sockets", 
+		"socketTiers": [3,3,3,3]
+	}
+]
+```
 
 ### "socket_randomly"
 
@@ -17,7 +26,16 @@ Here you define a rollChance, a rollCount and a max amount of rollable sockets m
 
 Example: 
 
-"function":"socket_randomly", "rollChance": 0.5, "rollCount": 3, "maxSockets": 2
+```
+"functions": [
+	{
+		"function":"socket_randomly", 
+		"rollChance": 0.5, 
+		"rollCount": 3, 
+		"maxSockets": 2
+	}
+]
+```
 
 ## 3. Via socket items
 
