@@ -1,3 +1,5 @@
+#### Effect Type: Potion
+
 - _Potion Name_, required, modid:potionname
 - _Amplifier_, required, any integer
 - _Duration_, required, any integer
