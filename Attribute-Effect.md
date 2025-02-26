@@ -17,3 +17,8 @@ Example:
     }
 ]
 ```
+
+Note: Some attribute effects will only apply during attacks.
+
+- Reach Distance, Attack Damage and Attack Speed on weapons will only apply when attacking
+- Armor and Armor Toughness on armor will only apply when getting attacked
