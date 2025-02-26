@@ -1,8 +1,9 @@
 ## Effect Types
 
+### Static
 - Attribute
 
-### - Activatable
+### Activatable
 - Potion
 - Bypass Iframes
 - Extra Iframes
