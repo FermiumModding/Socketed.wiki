@@ -12,16 +12,16 @@ Example:
 "Sub-Effects": [
 	{
 	  "Effect Type": "Undying Totem",
+	  "Targets": [{"Target Type": "Self"}],
 	  "Equipment Slot Type": "ALL",
-	  "Activator": {"Activator Type": "Multi Effect"},
-	  "Targets": [{"Target Type": "Self"}]
+	  "Activator": {"Activator Type": "Multi Effect"}
 	},
 	{
 	  "Effect Type": "Ignite",
-	  "Equipment Slot Type": "ALL",
 	  "Duration": "20",
-	  "Activator": {"Activator Type": "Multi Effect"},
-	  "Targets": [{"Target Type": "Self AOE", "Block Range": 5}]
+	  "Targets": [{"Target Type": "Self AOE", "Block Range": 5}],
+	  "Equipment Slot Type": "ALL",
+	  "Activator": {"Activator Type": "Multi Effect"}
 	}
 ]
 ```
