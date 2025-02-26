@@ -24,10 +24,10 @@ Example:
   ],
   "Filters": [
     {
+      "Filter Type": "Item",
       "Item Name": "minecraft:egg",
       "Item Metadata": 0,
-      "Strict Metadata": false,
-      "Filter Type": "Item"
+      "Strict Metadata": false
     }
   ]
 }
