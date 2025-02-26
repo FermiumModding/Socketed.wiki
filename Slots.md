@@ -12,7 +12,7 @@ Default slots of Socketed are
 - MAINHAND
 - OFFHAND
 
-Other slots:
+### - Other slots:
 - ALL
 - NONE
 
