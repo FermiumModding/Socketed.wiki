@@ -1,1 +1,2 @@
-todo
+- Activator, required, some effects require a specific Activator
+- Targets, required, at least one
