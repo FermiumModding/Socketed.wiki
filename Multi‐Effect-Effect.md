@@ -21,7 +21,7 @@ Example:
 	  "Equipment Slot Type": "ALL",
 	  "Duration": "20",
 	  "Activator": {"Activator Type": "Multi Effect"},
-	  "Targets": [{"Target Type": "Self"}]
+	  "Targets": [{"Target Type": "Self AOE", "Block Range": 5}]
 	}
 ]
 ```
