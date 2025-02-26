@@ -19,8 +19,8 @@ Example:
 
 ```
 "Activator": {
-	"Activation Rate": 9,
-	"Activator Type": "Passive"
+	"Activator Type": "Passive",
+	"Activation Rate": 20,
 	"Condition": {"Condition Type": "Is Burning"}
 }
 ````
