@@ -1,5 +1,12 @@
 Some gem effects allow for rolling a random value in a range when socketing a gem.
-All values that are random value ranges can either be defined as fixed numbers or as a range using the pattern
+All values that are random value ranges can either be defined as fixed numbers
+
+```
+"Amount": 3
+```
+
+
+or as a range using the pattern
 
 ```
 "Amount": "[min : max] int"
