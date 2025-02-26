@@ -20,8 +20,7 @@ Also the same as in gems, the color of how the combination and its effects will 
 
 ### "Effects"
 
-Also the same as in gems, list of effects 
-
+Also the same as in gems, list of [Gem Effects](https://github.com/fonnymunkey/Socketed/wiki/Effect-Types)
 
 ## Application options
 
