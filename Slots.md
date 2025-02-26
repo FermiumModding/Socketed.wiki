@@ -2,17 +2,17 @@ Effects define a slot type to specify for which kinds of items they are valid.
 
 Default slots of Socketed are
 
-### - BODY, consisting of
+#### BODY, consisting of
 - HEAD
 - CHEST
 - LEGS
 - FEET
 
-### - HAND, consisting of:
+#### HAND, consisting of:
 - MAINHAND
 - OFFHAND
 
-### - Other slots:
+#### Other slots:
 - ALL
 - NONE
 
