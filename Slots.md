@@ -1,4 +1,4 @@
-Effects define Slots for which they are valid.
+Effects define a slot type to specify for which kinds of items they are valid.
 
 Default slots of Socketed are
 
