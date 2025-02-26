@@ -1,1 +1,2 @@
-todo
+- Strength, required, any positive float
+- Inverted, default false
