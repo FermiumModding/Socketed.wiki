@@ -4,7 +4,7 @@ Using this activatable effect will recreate the effects of a Totem of Undying on
 
 Semi-Requires [_Death Totem Check_](https://github.com/fonnymunkey/Socketed/wiki/Death-Totem-Check-Activator) Activator. It will work without it, but will not protect against death then but only apply the described effects to the target.
 
-In order to cancel the death like an actual totem, this effect needs to be paired with a [Cancel Event Effect](https://github.com/fonnymunkey/Socketed/wiki/Cancel-Event-Effect) as a [Multi Effect](https://github.com/fonnymunkey/Socketed/wiki/Multi%E2%80%90Effect-Effect).
+In order to cancel the death like an actual totem, this effect needs to be paired with a [_Cancel Event_ Effect](https://github.com/fonnymunkey/Socketed/wiki/Cancel-Event-Effect) as a [_Multi Effect_](https://github.com/fonnymunkey/Socketed/wiki/Multi%E2%80%90Effect-Effect).
 
 Example:
 
