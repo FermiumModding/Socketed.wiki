@@ -6,6 +6,7 @@
 - [Damage Source](https://github.com/fonnymunkey/Socketed/wiki/Damage-Source-Condition)
 - [Elevation](https://github.com/fonnymunkey/Socketed/wiki/Elevation-Condition)
 - [Health Percent](https://github.com/fonnymunkey/Socketed/wiki/Health-Percent-Condition)
+- [Inverted](https://github.com/fonnymunkey/Socketed/wiki/Inverted-Condition)
 - [Is Boss](https://github.com/fonnymunkey/Socketed/wiki/Is-Boss-Condition)
 - [Is Burning](https://github.com/fonnymunkey/Socketed/wiki/Is-Burning-Condition)
 - [Is Wet](https://github.com/fonnymunkey/Socketed/wiki/Is-Wet-Condition)
