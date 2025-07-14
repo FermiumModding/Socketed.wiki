@@ -21,7 +21,7 @@ Gems and Gem Combinations have a list of effects defined by their _Effect Type_ 
 [RLSocketed](https://github.com/Nischhelm/RLSocketed/) adds
 - Dodge Force (Activatable)
 
-[DistinctSocketedDescriptions](https://github.com/Nischhelm/DistinctSocketDescriptions) adds the following Activatable effects
+[DistinctSocketedDescriptions](https://github.com/Nischhelm/DistinctSocketDescriptions) adds the following Static effects
 - DDD Apply Immunity
 - DDD Damage
 - DDD Remove Immunity
