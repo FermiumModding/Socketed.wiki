@@ -2,7 +2,7 @@
 
 - _Command_, required, command to execute
 
-Using this activatable effect will execute the given command string from the player entity. For convenience, the following flags can be used:
+Using this activatable effect will execute the given command string from the player entity. For convenience, the following flags can be used inside the command string:
 
 - _%playerName%_ game profile name of the executing player
 - _%playerUUID%_ uuid of the game profile, useful if spawning owned entities
