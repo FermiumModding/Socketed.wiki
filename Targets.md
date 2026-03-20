@@ -12,7 +12,7 @@ A potion gem effect will
 - _Self AOE_: apply the potion effect on entities around the player, excluding the player itself
 - _Other AOE_: apply the potion effect on the "other" entity defined by the activator, excluding that "other" entity.
 
-AOE targets require a specified Block _Range_ integer, which will be used to find entities in an AABB around the target with the specified radius. 
+AOE targets require a specified _Block Range_ integer, which will be used to find entities in an AABB around the target with the specified radius. They also accept an optional _Max Targets_ integer, which will make the effect only affect a specified amount of targets.
 
 ## Conditions
 
