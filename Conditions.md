@@ -15,6 +15,7 @@
 - [Light Level](https://github.com/fonnymunkey/Socketed/wiki/Light-Level-Condition)
 - [Multi](https://github.com/fonnymunkey/Socketed/wiki/Multi-Condition)
 - [Potion Active](https://github.com/fonnymunkey/Socketed/wiki/Potion-Active-Condition)
+- [Attack Cooldown](https://github.com/FermiumModding/Socketed/wiki/Attack-Cooldown-Condition)
 
 ## Who to check for
 
