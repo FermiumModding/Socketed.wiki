@@ -21,8 +21,8 @@ Gems and Gem Combinations have a list of effects defined by their _Effect Type_ 
 
 [RLSocketed](https://github.com/Nischhelm/RLSocketed/) adds
 - Dodge Force (Activatable)
-- Thirst (Activatable)
 - Temperature
+- Thirst (Activatable)
 
 [DistinctSocketedDescriptions](https://github.com/Nischhelm/DistinctSocketDescriptions) adds the following static effects
 - DDD Apply Immunity
