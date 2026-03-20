@@ -10,6 +10,7 @@ Gems and Gem Combinations have a list of effects defined by their _Effect Type_ 
 - [Bypass Iframes](https://github.com/fonnymunkey/Socketed/wiki/Bypass-Iframes-Effect)
 - [Cancel Event](https://github.com/fonnymunkey/Socketed/wiki/Cancel-Event-Effect)
 - [Explosion](https://github.com/fonnymunkey/Socketed/wiki/Explosion-Effect)
+- [Execute Command](https://github.com/FermiumModding/Socketed/wiki/Execute-Command-Effect)
 - [Extra Iframes](https://github.com/fonnymunkey/Socketed/wiki/Extra-Iframes-Effect)
 - [Ignite](https://github.com/fonnymunkey/Socketed/wiki/Ignite-Effect)
 - [Knockback](https://github.com/fonnymunkey/Socketed/wiki/Knockback-Effect)
@@ -17,7 +18,6 @@ Gems and Gem Combinations have a list of effects defined by their _Effect Type_ 
 - [Multi Effect](https://github.com/fonnymunkey/Socketed/wiki/Multi%E2%80%90Effect-Effect)
 - [Potion](https://github.com/fonnymunkey/Socketed/wiki/Potion-Effect)
 - [Undying Totem](https://github.com/fonnymunkey/Socketed/wiki/Undying-Totem-Effect)
-- [Execute Command](https://github.com/FermiumModding/Socketed/wiki/Execute-Command-Effect)
 
 [RLSocketed](https://github.com/Nischhelm/RLSocketed/) adds
 - Dodge Force (Activatable)
