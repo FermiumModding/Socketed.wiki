@@ -1,4 +1,4 @@
-### Effect Type: _Extra Iframes_
+### Effect Type: _Extra IFrame_
 
 - _Tick Amount_, required
 

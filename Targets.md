@@ -24,7 +24,7 @@ Example where an effect will trigger on bystanding enemies if they are burning, 
 "Targets": [
         {
           "Target Type": "Self AOE",
-          "Condition": { "Condition Type": "Is Burning" }
+          "Condition": { "Condition Type": "Entity State", "State": "BURNING" }
         },
         { 
           "Target Type": "Self",

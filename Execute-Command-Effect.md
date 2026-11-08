@@ -10,4 +10,7 @@ Using this activatable effect will execute the given command string from the pla
 
 same with _%targetName%_, _%targetUUID%_, _%targetX%_, _%targetY%_, _%targetZ%_, _%targetPos%_ for the target of this effects activator (can be the player itself if it's a Self target)
 
+Commands are run with full permissions, but command feedback is not shown in chat. 
+For safety against injecting commands with Name Tags, _%playerName%_ and _%targetName%_ only keep letters, numbers, _ and -
+
 Example: "kill %playerName%" to kill the user on activation

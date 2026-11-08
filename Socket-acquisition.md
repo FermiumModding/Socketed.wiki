@@ -39,4 +39,6 @@ Example:
 
 ## 3. Via socket items
 
-Socketed adds items for each socket type which can be added to items by combining the socketing tool, the socket item and the item to be socketed in a crafting grid. Socketed doesn't provide a default way to acquire those socket items.
+Socketed adds items for each socket type which can be added to items by combining the socket item and the item to be socketed in a crafting grid. 
+This only works if the item hasn't reached the max socket count defined in the config yet, and, if enchantment lock is enabled in the config, isn't enchanted. 
+Socketed doesn't provide a default way to acquire those socket items.

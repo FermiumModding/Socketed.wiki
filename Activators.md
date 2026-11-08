@@ -2,15 +2,25 @@ All [activatable effects](https://github.com/fonnymunkey/Socketed/wiki/Activatab
 
 ## Activator Types
 
-- [Attacking](https://github.com/fonnymunkey/Socketed/wiki/Attacking-Activator)
+### Socketed
 - [Attacked](https://github.com/fonnymunkey/Socketed/wiki/Attacked-Activator)
-- [Death Totem Check](https://github.com/fonnymunkey/Socketed/wiki/Death-Totem-Check-Activator)
+- [Attacking](https://github.com/fonnymunkey/Socketed/wiki/Attacking-Activator)
+- [Kill](https://github.com/fonnymunkey/Socketed/wiki/Kill-Activator)
 - [Multi Effect](https://github.com/fonnymunkey/Socketed/wiki/Multi-Effect-Activator)
 - [Passive](https://github.com/fonnymunkey/Socketed/wiki/Passive-Activator)
+
+### [Socketed Standard Expansion](https://github.com/fonnymunkey/SocketedStandardExpansion)
+- [Block Break](https://github.com/fonnymunkey/Socketed/wiki/Block-Break-Activator)
+- [Blocking](https://github.com/fonnymunkey/Socketed/wiki/Blocking-Activator)
+- [Death Totem Check](https://github.com/fonnymunkey/Socketed/wiki/Death-Totem-Check-Activator)
+- [Environmental Damage](https://github.com/fonnymunkey/Socketed/wiki/Environmental-Damage-Activator)
+- [Fall](https://github.com/fonnymunkey/Socketed/wiki/Fall-Activator)
+- [Jump](https://github.com/fonnymunkey/Socketed/wiki/Jump-Activator)
+- [Ranged Shot](https://github.com/fonnymunkey/Socketed/wiki/Ranged-Shot-Activator)
 - [Targeted](https://github.com/fonnymunkey/Socketed/wiki/Targeted-Activator)
 
-[RLSocketed](https://github.com/Nischhelm/RLSocketed/) adds
-- Dodge
+### [RLSocketed](https://github.com/Nischhelm/RLSocketed/)
+- [Dodge](https://github.com/fonnymunkey/Socketed/wiki/Dodge-Activator), requires Elenai Dodge
 
 ## Conditions
 
@@ -22,6 +32,6 @@ Example:
 "Activator": {
 	"Activator Type": "Passive",
 	"Activation Rate": 20,
-	"Condition": {"Condition Type": "Is Burning"}
+	"Condition": {"Condition Type": "Entity State", "State": "BURNING", "Check For Player": true}
 }
-````
+```
