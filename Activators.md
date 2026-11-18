@@ -22,6 +22,10 @@ All [activatable effects](https://github.com/fonnymunkey/Socketed/wiki/Activatab
 ### [RLSocketed](https://github.com/Nischhelm/RLSocketed/)
 - [Dodge](https://github.com/fonnymunkey/Socketed/wiki/Dodge-Activator), requires Elenai Dodge
 
+### [DistinctSocketDescriptions](https://github.com/Nischhelm/DistinctSocketDescriptions), requires Distinct Damage Descriptions
+- [DDD Attacked](https://github.com/fonnymunkey/Socketed/wiki/DDD-Attacked-Activator)
+- [DDD Attacking](https://github.com/fonnymunkey/Socketed/wiki/DDD-Attacking-Activator)
+
 ## Conditions
 
 Conditions will be checked for the "other" entity involved in the activation, which can be the player itself if there is no other entity (for example passive activation). Conditions can define to always check the player instead using the _Check For Player_ property. This condition will check per activation, while the condition defined in [targets](https://github.com/fonnymunkey/Socketed/wiki/Targets#conditions) will check per and for each effect target.

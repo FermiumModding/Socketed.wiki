@@ -48,10 +48,10 @@ Activatable
 - [Dodge Force](https://github.com/fonnymunkey/Socketed/wiki/Dodge-Force-Effect), requires Elenai Dodge
 - [Thirst](https://github.com/fonnymunkey/Socketed/wiki/Thirst-Effect), requires SimpleDifficulty
 
-### [DistinctSocketedDescriptions](https://github.com/Nischhelm/DistinctSocketDescriptions)
+### [DistinctSocketDescriptions](https://github.com/Nischhelm/DistinctSocketDescriptions)
 
-[DistinctSocketedDescriptions](https://github.com/Nischhelm/DistinctSocketDescriptions) adds the following static effects
-- DDD Apply Immunity
-- DDD Damage
-- DDD Remove Immunity
-- DDD Resistance
+Activatable, all require Distinct Damage Descriptions
+- [DDD Apply Immunity](https://github.com/fonnymunkey/Socketed/wiki/DDD-Apply-Immunity-Effect)
+- [DDD Damage](https://github.com/fonnymunkey/Socketed/wiki/DDD-Damage-Effect)
+- [DDD Remove Immunity](https://github.com/fonnymunkey/Socketed/wiki/DDD-Remove-Immunity-Effect)
+- [DDD Resistance](https://github.com/fonnymunkey/Socketed/wiki/DDD-Resistance-Effect)
