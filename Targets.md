@@ -16,7 +16,7 @@ AOE targets require a specified _Block Range_ integer, which will be used to fin
 
 ## Conditions
 
-Every target can have a [condition](https://github.com/fonnymunkey/Socketed/wiki/Conditions). Different than the condition of the [Activator](https://github.com/fonnymunkey/Socketed/wiki/Activators#conditions), this condition will be checked for each entity that will be a target of this effect. So for example in _Self AOE_ the activator condition checks on activation, while the target condition will check for each AOE target around the player. This allows for example to set a chance for the effect to trigger individually by affected entity instead of globally for all targets.
+Every target can have a [condition](https://github.com/fonnymunkey/Socketed/wiki/Conditions). Different than the condition of the [Activator](https://github.com/fonnymunkey/Socketed/wiki/Activators#conditions), this condition will be checked for each entity that will be a target of this effect. So for example in _Self AOE_ the activator condition checks on activation, while the target condition will check for each AOE target around the player. This allows for example to set a chance for the effect to trigger individually by affected entity instead of globally for all targets. The _Max Targets_ count will also only count those targets that fulfil the given condition(s).
 
 Example where an effect will trigger on bystanding enemies if they are burning, and can apply on the player with a rare chance of 1%:
 
